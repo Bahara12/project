@@ -1,0 +1,10 @@
+pyTelegramBotAPI
+python-dotenv
+requests
+Pillow
+qrcode[pil]
+wikipedia-api
+googletrans
+numpy
+matplotlib
+pandas
